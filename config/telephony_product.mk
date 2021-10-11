@@ -12,3 +12,7 @@ PRODUCT_PACKAGES += lineage_ringtone_sounds
 
 # Default ringtone, an AOSP sound
 PRODUCT_PRODUCT_PROPERTIES += ro.config.ringtone=Orion.ogg
+
+# Enable support of one-handed mode
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.support_one_handed_mode=true
