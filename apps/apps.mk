@@ -27,3 +27,6 @@ PRODUCT_PACKAGES += \
 
 # Camelot, the PDF viewer
 PRODUCT_PACKAGES += Camelot
+
+# Folio, the gallery, in place of AOSP's Gallery2
+PRODUCT_PACKAGES += Folio
