@@ -30,3 +30,6 @@ PRODUCT_PACKAGES += Camelot
 
 # Folio, the gallery, in place of AOSP's Gallery2
 PRODUCT_PACKAGES += Folio
+
+# Iris, the camera, in place of AOSP's Camera2
+PRODUCT_PACKAGES += Iris
