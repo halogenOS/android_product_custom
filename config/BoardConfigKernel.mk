@@ -178,4 +178,16 @@ endif
 
 endif
 
+# device_kernel_headers exports the headers of the kernel built from source, so a second set of
+# kernel headers would decide by include order which struct layout a module gets.
+_board_kernel_header_dirs := $(strip $(wildcard $(TARGET_DEVICE_DIR)/kernel-headers \
+  $(TARGET_BOARD_KERNEL_HEADERS) $(PRODUCT_VENDOR_KERNEL_HEADERS)))
+ifneq ($(and $(strip $(BOARD_KERNEL_BUILD_MODULE)),$(_board_kernel_header_dirs)),)
+  $(error BOARD_KERNEL_BUILD_MODULE is set to $(strip $(BOARD_KERNEL_BUILD_MODULE)), and the \
+    kernel header directories $(_board_kernel_header_dirs) exist too, from the kernel-headers \
+    folder of the device, TARGET_BOARD_KERNEL_HEADERS or PRODUCT_VENDOR_KERNEL_HEADERS. The \
+    kernel built from source is the only source of the kernel headers: remove these directories \
+    and the variables that name them.)
+endif
+
 $(foreach v,$(filter _board_kernel_%,$(.VARIABLES)),$(eval $(v) :=))
