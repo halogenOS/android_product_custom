@@ -1,0 +1,6 @@
+# SPDX-FileCopyrightText: The halogenOS Project
+# SPDX-License-Identifier: Apache-2.0
+name: "RELEASE_APEX_USE_EROFS_PREINSTALLED"
+value: {
+  bool_value: true
+}
