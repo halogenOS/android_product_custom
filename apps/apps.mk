@@ -32,3 +32,10 @@ PRODUCT_PACKAGES += Folio
 
 # Iris, the camera, in place of AOSP's Camera2
 PRODUCT_PACKAGES += Iris
+
+# The font packages that the font picker offers
+PRODUCT_PACKAGES += \
+    AdwaitaSansFontPackage \
+    FigtreeFontPackage \
+    LatoFontPackage \
+    RubikFontPackage
