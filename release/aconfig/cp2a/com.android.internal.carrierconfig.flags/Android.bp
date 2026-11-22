@@ -1,0 +1,10 @@
+// SPDX-FileCopyrightText: The halogenOS Project
+// SPDX-License-Identifier: Apache-2.0
+
+aconfig_values {
+    name: "aconfig-values-custom-cp2a-com.android.internal.carrierconfig.flags-all",
+    package: "com.android.internal.carrierconfig.flags",
+    srcs: [
+        "*_flag_values.textproto",
+    ],
+}
