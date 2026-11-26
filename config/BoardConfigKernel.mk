@@ -73,8 +73,8 @@ _board_kernel_next_compiler := Remove it. The kernel builds with clang and its L
 $(call _board_kernel_stop,TARGET_KERNEL_CROSS_COMPILE_PREFIX KERNEL_TOOLCHAIN \
   KERNEL_TOOLCHAIN_PREFIX KERNEL_CC KERNEL_CLANG_TRIPLE,%,$(_board_kernel_next_compiler))
 
-_board_kernel_next_sysroot := Kernels 6.11 and newer, which need the host sysroot, are not \
-  supported. Use a kernel source below 6.11, and remove the variable.
+_board_kernel_next_sysroot := Remove it. kernel_build builds the host programs of every kernel \
+  against the sysroot of the tree.
 $(call _board_kernel_stop,TARGET_KERNEL_LIBC_SYSROOT_USE,host,$(_board_kernel_next_sysroot))
 
 _board_kernel_next_rust := Remove it. The kernel builds without Rust.
