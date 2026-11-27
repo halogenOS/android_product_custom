@@ -1,0 +1,8 @@
+# SPDX-FileCopyrightText: The halogenOS Project
+# SPDX-License-Identifier: Apache-2.0
+flag_value {
+  package: "android.os.vibrator"
+  name: "keyboard_intensity_slider_enabled"
+  state: ENABLED
+  permission: READ_ONLY
+}
