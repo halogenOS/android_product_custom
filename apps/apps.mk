@@ -24,6 +24,12 @@ PRODUCT_PACKAGES += \
     CustomClockStylesThemePickerOverlay \
     custom_overlay_config.xml
 
+# StandbyVariants, the screensavers for a charging stand, with the overlay that adds the clock styles to the plugin
+# list of the Standby clock for user builds
+PRODUCT_PACKAGES += \
+    StandbyVariants \
+    CustomClockStylesStandbyVariantsClockOverlay
+
 # Camelot, the PDF viewer
 PRODUCT_PACKAGES += Camelot
 
