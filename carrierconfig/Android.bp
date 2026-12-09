@@ -1,0 +1,9 @@
+// SPDX-FileCopyrightText: The halogenOS Project
+// SPDX-License-Identifier: Apache-2.0
+
+prebuilt_etc {
+    name: "product_carrierconfig_defaults",
+    srcs: ["*.xml"],
+    sub_dir: "carrierconfig",
+    product_specific: true,
+}

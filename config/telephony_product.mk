@@ -17,5 +17,5 @@ PRODUCT_PRODUCT_PROPERTIES += ro.config.ringtone=Orion.ogg
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.support_one_handed_mode?=true
 
-# Install the overlay from packages/overlays/Custom that sets the CarrierConfig defaults
-PRODUCT_PACKAGES += CustomDefaultsCarrierConfigOverlay
+# Install product-level CarrierConfig default fragments into /product/etc/carrierconfig
+PRODUCT_PACKAGES += product_carrierconfig_defaults
