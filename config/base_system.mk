@@ -6,3 +6,4 @@ include product/custom/compilation/compilation.mk
 include product/custom/art/art.mk
 include product/custom/tools/tools.mk
 include product/custom/apps/apps_system.mk
+include product/custom/updater/updater.mk

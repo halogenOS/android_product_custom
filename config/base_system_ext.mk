@@ -4,3 +4,4 @@
 
 include product/custom/apps/apps_system_ext.mk
 include product/custom/tools/tools_system_ext.mk
+include product/custom/updater/updater_system_ext.mk
