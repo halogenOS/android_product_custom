@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: The halogenOS Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<carrier_config_list>
+    <carrier_config>
+        <boolean name="show_iccid_in_sim_status_bool" value="true" />
+    </carrier_config>
+</carrier_config_list>
