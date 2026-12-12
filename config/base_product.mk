@@ -9,3 +9,4 @@ include product/custom/apps/apps.mk
 include product/custom/sounds/sounds.mk
 include product/custom/charger/charger.mk
 include product/custom/overlays/overlays.mk
+include product/custom/updater/updater_product.mk
